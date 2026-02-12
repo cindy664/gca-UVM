@@ -1,4 +1,129 @@
-{
-"secondaryBrandColor":"#ffb300",
-"primaryBrandColor":"#000000",
-}
+[
+  {
+    "item": "home",
+    "schoolname": "The University of Vermont",
+    "abbreviation": "UVM",
+    "genericProgramName": "The Global Career Accelerator",
+    "secondaryBrandColor": "#FFD100",
+    "primaryBrandColor": "#164734",
+    "buttonColor": "#007155",
+    "buttonTextColor": "#ffffff",
+    "logo": "https://d15k2d11r6t6rl.cloudfront.net/public/users/Integrators/669d5713-9b6a-46bb-bd7e-c542cff6dd6a/bad0d961febe4f229536d370ebbb97ed/logo-school-dynamic-email/uvm-new.png",
+    "cobranded_logo": "https://d15k2d11r6t6rl.cloudfront.net/public/users/Integrators/669d5713-9b6a-46bb-bd7e-c542cff6dd6a/bad0d961febe4f229536d370ebbb97ed/logo-school-cobrand-gca-dynamic-email/uvm-new.png",
+    "partner_id": "001Rd0000036VgvIAE",
+    "programName": "UVM Global Career Accelerator",
+    "termsandConditionsPolicy": "https://www.uvm.edu/compliance/website-privacy-policy/terms-use",
+    "registrationMessage": "Registration is now open.",
+    "credits": "4 UVM credits",
+    "startDate": "May 18",
+    "endDate": "August 7"
+  },
+  {
+    "item": "about",
+    "schoolname": "The University of Vermont",
+    "genericProgramName": "The Global Career Accelerator",
+    "schoolFullAddress": "438 College Street\r\nBurlington, Vermont 05405",
+    "abbreviation": "UVM",
+    "phone": "(802) 659-2113",
+    "credits": "4 UVM credits",
+    "programFee": "+ 2,450",
+    "seasonYear": "Summer 2026",
+    "term": "Summer",
+    "season": "Summer",
+    "registrationMessage": "Registration is now open."
+  },
+  {
+    "item": "explore-tracks",
+    "credits": "4 UVM credits",
+    "abbreviation": "UVM",
+    "registrationMessage": "Registration is now open."
+  },
+  {
+    "item": "digital-marketing",
+    "schoolname": "The University of Vermont",
+    "trackTitle": "Digital Marketing Track",
+    "credits": "4 UVM credits",
+    "abbreviation": "UVM",
+    "registrationMessage": "2026 Summer registration is now open.",
+    "courseCode1": "CAS 1990 - OL2",
+    "seasonYear1": "Summer 2026",
+    "seasonYear2": "Fall 2026",
+    "term1StartDate": "May 18",
+    "term1EndDate": "August 7",
+    "term2StartDate": "August 31",
+    "term2EndDate": "December 18"
+  },
+  {
+    "item": "coding-for-web",
+    "schoolname": "The University of Vermont",
+    "trackTitle": "Web Development for Everyone Track",
+    "credits": "4 UVM credits",
+    "abbreviation": "UVM",
+    "registrationMessage": "2026 Summer registration is now open.",
+    "courseCode1": "CAS 1990 - OL2",
+    "seasonYear1": "Summer 2026",
+    "seasonYear2": "Fall 2026",
+    "term1StartDate": "May 18",
+    "term1EndDate": "August 7",
+    "term2StartDate": "August 31",
+    "term2EndDate": "December 18"
+  },
+  {
+    "item": "data-analytics",
+    "schoolname": "The University of Vermont",
+    "trackTitle": "Data Analytics Track",
+    "credits": "4 UVM credits",
+    "abbreviation": "UVM",
+    "registrationMessage": "2026 Summer registration is now open.",
+    "courseCode1": "CAS 1990 - OL2",
+    "seasonYear1": "Summer 2026",
+    "seasonYear2": "Fall 2026",
+    "term1StartDate": "May 18",
+    "term1EndDate": "August 7",
+    "term2StartDate": "August 31",
+    "term2EndDate": "December 18"
+  },
+  {
+    "item": "coding-for-data",
+    "schoolname": "The University of Vermont",
+    "trackTitle": "Coding for Data Track",
+    "credits": "4 UVM credits",
+    "abbreviation": "UVM",
+    "registrationMessage": "2026 Summer registration is now open.",
+    "courseCode1": "CAS 1990 - OL2",
+    "seasonYear1": "Summer 2026",
+    "seasonYear2": "Fall 2026",
+    "term1StartDate": "May 18",
+    "term1EndDate": "August 7",
+    "term2StartDate": "August 31",
+    "term2EndDate": "December 18"
+  },
+  {
+    "item": "career-rotation",
+    "schoolname": "The University of Vermont",
+    "trackTitle": "Career Rotation Track",
+    "credits": "4 UVM credits",
+    "abbreviation": "UVM",
+    "registrationMessage": "2026 Summer registration is now open.",
+    "courseCode1": "CAS 1990 - OL2",
+    "seasonYear1": "Summer 2026",
+    "seasonYear2": "Fall 2026",
+    "term1StartDate": "May 18",
+    "term1EndDate": "August 7",
+    "term2StartDate": "August 31",
+    "term2EndDate": "December 18"
+  },
+  {
+    "item": "reserve-a-seat",
+    "programName": "UVM Global Career Accelerator",
+    "registrationMessage": "Registration is now open.",
+    "phone": "(802) 659-2113",
+    "abbreviation": "UVM"
+  },
+  {
+    "item": "begin",
+    "credits": "4 UVM credits",
+    "abbreviation": "UVM",
+    "phone": "(802) 659-2113"
+  }
+]
